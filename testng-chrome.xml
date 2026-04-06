@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IPL Chrome Suite">
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Footer Test Chrome">
+        <classes>
+            <class name="tests.FlowTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IPL Edge Suite">
+
+    <parameter name="browser" value="edge"/>
+
+    <test name="Footer Test Edge">
+        <classes>
+            <class name="tests.FooterTest"/>
+        </classes>
+    </test>
+
+</suite>
